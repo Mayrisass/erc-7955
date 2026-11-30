@@ -1,0 +1,33 @@
+{
+  "name": "@erc-7955/pundix",
+  "version": "1.0.0",
+  "description": "Hardened PUNDIX Token, Transparent Proxy, ProxyAdmin, and ETH/ERC20 Withdrawal Suite",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "configure": "node scripts/configure.mjs",
+    "setup:solc": "node scripts/setup-solc.mjs",
+    "compile": "hardhat compile",
+    "test": "hardhat test nodejs",
+    "deploy:local": "hardhat run scripts/deploy.ts",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network mainnet",
+    "withdraw:eth:sepolia": "hardhat run scripts/withdraw-eth.ts --network sepolia",
+    "withdraw:eth:mainnet": "hardhat run scripts/withdraw-eth.ts --network mainnet",
+    "withdraw:erc20:sepolia": "hardhat run scripts/withdraw-erc20.ts --network sepolia",
+    "withdraw:erc20:mainnet": "hardhat run scripts/withdraw-erc20.ts --network mainnet",
+    "upgrade:sepolia": "hardhat run scripts/upgrade.ts --network sepolia",
+    "upgrade:mainnet": "hardhat run scripts/upgrade.ts --network mainnet",
+    "status:sepolia": "hardhat run scripts/status.ts --network sepolia",
+    "status:mainnet": "hardhat run scripts/status.ts --network mainnet"
+  },
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@types/node": "^22.18.0",
+    "hardhat": "^3.0.4",
+    "viem": "^2.37.1"
+  }
+}

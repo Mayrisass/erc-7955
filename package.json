@@ -8,10 +8,23 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "npm run compile -w packages/core && tsc --build && npm run build -w packages/app",
+    "setup:solc": "node packages/pundix/scripts/setup-solc.mjs",
+    "pundix:configure": "npm run configure -w packages/pundix",
+    "build": "npm run compile -w packages/core && npm run compile -w packages/pundix && tsc --build && npm run build -w packages/app",
     "lint": "biome check",
     "start": "npm start -w packages/app --",
-    "test": "npm test -w packages/core --"
+    "test": "npm test -w packages/core && npm test -w packages/pundix",
+    "pundix:deploy:local": "npm run deploy:local -w packages/pundix",
+    "pundix:deploy:sepolia": "npm run deploy:sepolia -w packages/pundix",
+    "pundix:deploy:mainnet": "npm run deploy:mainnet -w packages/pundix",
+    "pundix:withdraw:eth:sepolia": "npm run withdraw:eth:sepolia -w packages/pundix",
+    "pundix:withdraw:eth:mainnet": "npm run withdraw:eth:mainnet -w packages/pundix",
+    "pundix:withdraw:erc20:sepolia": "npm run withdraw:erc20:sepolia -w packages/pundix",
+    "pundix:withdraw:erc20:mainnet": "npm run withdraw:erc20:mainnet -w packages/pundix",
+    "pundix:upgrade:sepolia": "npm run upgrade:sepolia -w packages/pundix",
+    "pundix:upgrade:mainnet": "npm run upgrade:mainnet -w packages/pundix",
+    "pundix:status:sepolia": "npm run status:sepolia -w packages/pundix",
+    "pundix:status:mainnet": "npm run status:mainnet -w packages/pundix"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.2.2",
