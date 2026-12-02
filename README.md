@@ -23,6 +23,23 @@ This guarantees a CREATE2 factory contract be deployed to `0xC0DEb853af168215879
 
 This repository contains a reference `Bootstrap` contract that the deployer account can delegate to in order to deploy the CREATE2 factory.
 
+## Token list
+
+The app publishes an [ERC-20 token list](packages/app/public/tokenlist.json) at
+`tokenlist.json` (relative to the app's base URL). It follows the
+[Uniswap Token Lists schema](https://github.com/Uniswap/token-lists/blob/main/src/tokenlist.schema.json)
+and currently contains Jito Staked SOL (JitoSOL) on Base (chain ID 8453),
+contract `0x97bE14Dd8f994A5364573BC035D85309E7CB34de`, with 9 decimals.
+The app links to the downloadable JSON in its footer.
+
+JitoSOL is native to Solana (SPL mint
+`J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn`, 9 decimals). The Base
+entry is the EVM representation; the Solana mint is not a separate ERC-20 entry.
+The Base address is listed by [CoinGecko](https://www.coingecko.com/en/coins/jito-staked-sol),
+and [Jito's technical FAQ](https://www.jito.network/docs/jitosol/faqs/technical-faqs/)
+documents the native mint. Token addresses and metadata should be independently
+verified before use in transactions.
+
 ## Known Issues
 
 It is possible to front-run transactions that invalidate the deployer's EIP-7702 delegation and cause the deployment to fail. This, however, comes at a gas cost to the attacker, with limited benefit beyond delaying the deployment of the CREATE2 factory. Additionally, persistent attackers can be circumvented by either using private transaction queues or working with block builders directly to ensure that the EIP-7702 bootstrapping transaction is not front-run.

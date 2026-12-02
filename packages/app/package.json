@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "start": "vite"
+    "start": "vite",
+    "test": "node --test test/*.test.mjs"
   },
   "author": "Safe Research <research@safe.global>",
   "license": "GPL-3.0-only",

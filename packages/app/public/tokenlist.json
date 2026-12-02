@@ -1,0 +1,25 @@
+{
+  "name": "ERC 7955 Token List",
+  "timestamp": "2026-12-02T07:23:46Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tokens": [
+    {
+      "chainId": 8453,
+      "address": "0x97bE14Dd8f994A5364573BC035D85309E7CB34de",
+      "name": "Jito Staked SOL",
+      "symbol": "JitoSOL",
+      "decimals": 9,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png",
+      "extensions": {
+        "description": "MEV-Powered Liquid Staking Token",
+        "twitter": "https://twitter.com/jito_sol",
+        "coingeckoId": "jito-staked-sol",
+        "website": "https://www.jito.network/"
+      }
+    }
+  ]
+}
