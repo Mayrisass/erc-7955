@@ -84,6 +84,10 @@ function App() {
           </Anchor>
           <Text>&nbsp;&hearts;&nbsp;</Text>
           <Anchor href={`${import.meta.env.BASE_URL}status/`}>Status</Anchor>
+          <Text>&nbsp;&hearts;&nbsp;</Text>
+          <Anchor href={`${import.meta.env.BASE_URL}tokenlist.json`}>
+            Token list
+          </Anchor>
         </Group>
       </AppShell.Footer>
     </AppShell>
