@@ -30,7 +30,9 @@ The app publishes an [ERC-20 token list](packages/app/public/tokenlist.json) at
 [Uniswap Token Lists schema](https://github.com/Uniswap/token-lists/blob/main/src/tokenlist.schema.json)
 and currently contains Jito Staked SOL (JitoSOL) on Base (chain ID 8453),
 contract `0x97bE14Dd8f994A5364573BC035D85309E7CB34de`, with 9 decimals.
-The app links to the downloadable JSON in its footer.
+The app displays a JitoSOL information card on its home page, using the list
+for the Base contract address and metadata. This does not require a wallet
+connection or deploy a new token. The footer also links to the downloadable JSON.
 
 JitoSOL is native to Solana (SPL mint
 `J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn`, 9 decimals). The Base
@@ -39,6 +41,12 @@ The Base address is listed by [CoinGecko](https://www.coingecko.com/en/coins/jit
 and [Jito's technical FAQ](https://www.jito.network/docs/jitosol/faqs/technical-faqs/)
 documents the native mint. Token addresses and metadata should be independently
 verified before use in transactions.
+
+To put the app online with this repository's Publish workflow, enable GitHub
+Pages in **Settings → Pages** and choose **GitHub Actions** as the source. Then
+run **Actions → Publish → Run workflow** on `main`. Until GitHub Pages is enabled
+and the workflow succeeds, the website is not publicly hosted, even though the
+token-list JSON is available in the GitHub repository.
 
 ## Known Issues
 

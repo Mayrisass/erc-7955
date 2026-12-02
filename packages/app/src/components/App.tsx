@@ -12,6 +12,7 @@ import {
 import { useState } from "react";
 import { Connect } from "$/components/Connect.tsx";
 import { Deploy } from "$/components/Deploy.tsx";
+import { JitoSol } from "$/components/JitoSol.tsx";
 
 function App() {
   const [showBanner, setShowBanner] = useState(true);
@@ -41,6 +42,8 @@ function App() {
               <Space h="md" />
             </>
           )}
+          <JitoSol />
+          <Space h="xl" />
           <Blockquote>
             <Text>
               The ERC-7955 permissionless CREATE2 factory can be deployed by
