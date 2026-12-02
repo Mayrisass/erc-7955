@@ -3,7 +3,12 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 export default defineConfig({
+  // GitHub Pages project sites are served under /<repository>/, not /.
+  base: process.env.GITHUB_PAGES_BASE ?? "/",
   plugins: [react()],
+  server: {
+    allowedHosts: [".e2b.app"],
+  },
   build: {
     rollupOptions: {
       input: {
