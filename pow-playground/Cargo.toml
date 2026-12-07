@@ -1,0 +1,22 @@
+[package]
+name = "pow-playground"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.66"
+description = "Zero-dependency proof-of-work playground: mine, verify and benchmark against adjustable targets"
+license = "MIT"
+repository = "https://github.com/Mayrisass/pow-playground"
+keywords = ["proof-of-work", "sha256", "mining", "benchmark"]
+categories = ["command-line-utilities", "cryptography"]
+
+[[bin]]
+name = "pow"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
